@@ -1,0 +1,7 @@
+# Runtime dependencies for llmops-platform.
+# Pinned to compatible minimums; see pyproject.toml for the source of truth.
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+httpx>=0.27

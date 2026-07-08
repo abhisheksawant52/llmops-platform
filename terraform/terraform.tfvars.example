@@ -1,0 +1,13 @@
+aws_region  = "us-east-1"
+environment = "dev"
+name_prefix = "llmops"
+
+ecr_image_tag_mutability   = "IMMUTABLE"
+prompt_store_force_destroy = false
+
+enable_rds         = false
+rds_instance_class = "db.t3.micro"
+
+tags = {
+  Owner = "platform-team"
+}

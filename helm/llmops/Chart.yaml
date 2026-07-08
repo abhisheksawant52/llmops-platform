@@ -1,0 +1,14 @@
+apiVersion: v2
+name: llmops
+description: A Helm chart for the llmops-platform FastAPI service.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - llmops
+  - llm
+  - fastapi
+maintainers:
+  - name: Abhishek Sawant
+sources:
+  - https://github.com/abhisheksawant52/llmops-platform
